@@ -8,7 +8,7 @@
  * 伺服器獨立設定：各伺服器設定透過 storage.py 儲存於本機的 data/guilds.json。
 環境需求與安裝
 # 安裝相依套件：
-**pip install -r requirements.txt**
+pip install -r requirements.txt
 
 # requirements.txt 內容：
 discord.py>=2.7.1
@@ -22,7 +22,7 @@ python-dotenv>=1.2.4
 # 執行方式
 **python app.py**
 
-常用指令
+# 常用指令
 需具備「管理伺服器」權限方可使用 /antinuke 群組指令：
  * /antinuke log_channel：設定通知頻道
  * /antinuke whitelist_add / /antinuke whitelist_remove：管理白名單成員
